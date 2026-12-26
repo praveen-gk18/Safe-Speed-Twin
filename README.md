@@ -152,7 +152,7 @@ Safe-Speed-Twin/
 ---
 
 ## 8. Demo, Pitch & Team
-* **Live Deployment:** *(Add Vercel URL once deployed)*
+* **Live Deployment:** https://safe-speed-twin.vercel.app
 * **Demo Video (≤ 2 Mins):** *(Add Google Drive / YouTube demo link)*
 * **Pitch Deck:** *(Add slides link)*
 * **Team:** **Praveen GK** — *Full-Stack, Geospatial Digital Twin & Simulation Lead* (`https://github.com/praveen-gk18`)

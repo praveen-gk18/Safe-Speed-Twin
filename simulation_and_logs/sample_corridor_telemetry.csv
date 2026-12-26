@@ -1,0 +1,161 @@
+scenario,segment_id,chainage_km,landmark,lighting,weather,rumble_strips,solar_blinkers,high_grip,base_risk,raw_risk,final_risk_score,tier,recommended_speed_kmh,static_limit_kmh,hard_braking_per_week
+Day_Clear_Baseline,SEG-01,0.0-0.1,"Poonamallee Outer East",Day,"Clear",false,false,false,9,9,9,SAFE,70,80,3
+Day_Clear_Baseline,SEG-02,0.1-0.2,"Nazarathpet West",Day,"Clear",false,false,false,11,11,11,SAFE,70,80,4
+Day_Clear_Baseline,SEG-03,0.2-0.3,"Kuthambakkam Entry",Day,"Clear",false,false,false,30,30,30,SAFE,70,80,11
+Day_Clear_Baseline,SEG-04,0.3-0.4,"Kuthambakkam Service Merge",Day,"Clear",false,false,false,36,36,36,CAUTION,50,80,14
+Day_Clear_Baseline,SEG-05,0.4-0.5,"Logistics Park Front",Day,"Clear",false,false,false,14,14,14,SAFE,70,80,5
+Day_Clear_Baseline,SEG-06,0.5-0.6,"Palanjur East Approach",Day,"Clear",false,false,false,38,38,38,CAUTION,50,80,12
+Day_Clear_Baseline,SEG-07,0.6-0.7,"Palanjur Bend (Blackspot)",Day,"Clear",false,false,false,69,69,69,DANGER,35,70,29
+Day_Clear_Baseline,SEG-08,0.7-0.8,"Palanjur Curve Apex",Day,"Clear",false,false,false,58,58,58,CAUTION,50,70,22
+Day_Clear_Baseline,SEG-09,0.8-0.9,"Palanjur Drain Crossing",Day,"Clear",false,false,false,44,44,44,CAUTION,50,70,16
+Day_Clear_Baseline,SEG-10,0.9-1.0,"Chembarambakkam Feeder Rd",Day,"Clear",false,false,false,42,42,42,CAUTION,50,80,18
+Day_Clear_Baseline,SEG-11,1.0-1.1,"NH-48 Lakefront Straight",Day,"Clear",false,false,false,12,12,12,SAFE,70,80,4
+Day_Clear_Baseline,SEG-12,1.1-1.2,"Weighbridge Lane",Day,"Clear",false,false,false,28,28,28,SAFE,70,80,12
+Day_Clear_Baseline,SEG-13,1.2-1.3,"Thandalam East",Day,"Clear",false,false,false,10,10,10,SAFE,70,80,3
+Day_Clear_Baseline,SEG-14,1.3-1.4,"College Bus Crossing",Day,"Clear",false,false,false,38,38,38,CAUTION,50,70,17
+Day_Clear_Baseline,SEG-15,1.4-1.5,"Thandalam Hospital Gate",Day,"Clear",false,false,false,65,65,65,DANGER,35,70,27
+Day_Clear_Baseline,SEG-16,1.5-1.6,"Thandalam West Flyover Ramp",Day,"Clear",false,false,false,37,37,37,CAUTION,50,70,15
+Day_Clear_Baseline,SEG-17,1.6-1.7,"NH-48 Elevated Exit",Day,"Clear",false,false,false,22,22,22,SAFE,70,80,9
+Day_Clear_Baseline,SEG-18,1.7-1.8,"Irungattukottai East",Day,"Clear",false,false,false,11,11,11,SAFE,70,80,4
+Day_Clear_Baseline,SEG-19,1.8-1.9,"Container Depot Gate",Day,"Clear",false,false,false,27,27,27,SAFE,70,80,11
+Day_Clear_Baseline,SEG-20,1.9-2.0,"Sriperumbudur Approach",Day,"Clear",false,false,false,12,12,12,SAFE,70,80,4
+Day_Clear_RumbleOnRed,SEG-01,0.0-0.1,"Poonamallee Outer East",Day,"Clear",false,false,false,9,9,9,SAFE,70,80,3
+Day_Clear_RumbleOnRed,SEG-02,0.1-0.2,"Nazarathpet West",Day,"Clear",false,false,false,11,11,11,SAFE,70,80,4
+Day_Clear_RumbleOnRed,SEG-03,0.2-0.3,"Kuthambakkam Entry",Day,"Clear",false,false,false,30,30,30,SAFE,70,80,11
+Day_Clear_RumbleOnRed,SEG-04,0.3-0.4,"Kuthambakkam Service Merge",Day,"Clear",false,false,false,36,36,36,CAUTION,50,80,14
+Day_Clear_RumbleOnRed,SEG-05,0.4-0.5,"Logistics Park Front",Day,"Clear",false,false,false,14,14,14,SAFE,70,80,5
+Day_Clear_RumbleOnRed,SEG-06,0.5-0.6,"Palanjur East Approach",Day,"Clear",false,false,false,38,38,38,CAUTION,50,80,12
+Day_Clear_RumbleOnRed,SEG-07,0.6-0.7,"Palanjur Bend (Blackspot)",Day,"Clear",true,false,false,69,69,59,CAUTION,50,70,29
+Day_Clear_RumbleOnRed,SEG-08,0.7-0.8,"Palanjur Curve Apex",Day,"Clear",false,false,false,58,58,58,CAUTION,50,70,22
+Day_Clear_RumbleOnRed,SEG-09,0.8-0.9,"Palanjur Drain Crossing",Day,"Clear",false,false,false,44,44,44,CAUTION,50,70,16
+Day_Clear_RumbleOnRed,SEG-10,0.9-1.0,"Chembarambakkam Feeder Rd",Day,"Clear",false,false,false,42,42,42,CAUTION,50,80,18
+Day_Clear_RumbleOnRed,SEG-11,1.0-1.1,"NH-48 Lakefront Straight",Day,"Clear",false,false,false,12,12,12,SAFE,70,80,4
+Day_Clear_RumbleOnRed,SEG-12,1.1-1.2,"Weighbridge Lane",Day,"Clear",false,false,false,28,28,28,SAFE,70,80,12
+Day_Clear_RumbleOnRed,SEG-13,1.2-1.3,"Thandalam East",Day,"Clear",false,false,false,10,10,10,SAFE,70,80,3
+Day_Clear_RumbleOnRed,SEG-14,1.3-1.4,"College Bus Crossing",Day,"Clear",false,false,false,38,38,38,CAUTION,50,70,17
+Day_Clear_RumbleOnRed,SEG-15,1.4-1.5,"Thandalam Hospital Gate",Day,"Clear",true,false,false,65,65,55,CAUTION,50,70,27
+Day_Clear_RumbleOnRed,SEG-16,1.5-1.6,"Thandalam West Flyover Ramp",Day,"Clear",false,false,false,37,37,37,CAUTION,50,70,15
+Day_Clear_RumbleOnRed,SEG-17,1.6-1.7,"NH-48 Elevated Exit",Day,"Clear",false,false,false,22,22,22,SAFE,70,80,9
+Day_Clear_RumbleOnRed,SEG-18,1.7-1.8,"Irungattukottai East",Day,"Clear",false,false,false,11,11,11,SAFE,70,80,4
+Day_Clear_RumbleOnRed,SEG-19,1.8-1.9,"Container Depot Gate",Day,"Clear",false,false,false,27,27,27,SAFE,70,80,11
+Day_Clear_RumbleOnRed,SEG-20,1.9-2.0,"Sriperumbudur Approach",Day,"Clear",false,false,false,12,12,12,SAFE,70,80,4
+Night_Clear_Baseline,SEG-01,0.0-0.1,"Poonamallee Outer East",Night,"Clear",false,false,false,9,27,27,SAFE,70,80,3
+Night_Clear_Baseline,SEG-02,0.1-0.2,"Nazarathpet West",Night,"Clear",false,false,false,11,29,29,SAFE,70,80,4
+Night_Clear_Baseline,SEG-03,0.2-0.3,"Kuthambakkam Entry",Night,"Clear",false,false,false,30,48,48,CAUTION,50,80,11
+Night_Clear_Baseline,SEG-04,0.3-0.4,"Kuthambakkam Service Merge",Night,"Clear",false,false,false,36,54,54,CAUTION,50,80,14
+Night_Clear_Baseline,SEG-05,0.4-0.5,"Logistics Park Front",Night,"Clear",false,false,false,14,32,32,CAUTION,50,80,5
+Night_Clear_Baseline,SEG-06,0.5-0.6,"Palanjur East Approach",Night,"Clear",false,false,false,38,56,56,CAUTION,50,80,12
+Night_Clear_Baseline,SEG-07,0.6-0.7,"Palanjur Bend (Blackspot)",Night,"Clear",false,false,false,69,87,87,DANGER,35,70,29
+Night_Clear_Baseline,SEG-08,0.7-0.8,"Palanjur Curve Apex",Night,"Clear",false,false,false,58,76,76,DANGER,35,70,22
+Night_Clear_Baseline,SEG-09,0.8-0.9,"Palanjur Drain Crossing",Night,"Clear",false,false,false,44,62,62,DANGER,35,70,16
+Night_Clear_Baseline,SEG-10,0.9-1.0,"Chembarambakkam Feeder Rd",Night,"Clear",false,false,false,42,60,60,CAUTION,50,80,18
+Night_Clear_Baseline,SEG-11,1.0-1.1,"NH-48 Lakefront Straight",Night,"Clear",false,false,false,12,30,30,SAFE,70,80,4
+Night_Clear_Baseline,SEG-12,1.1-1.2,"Weighbridge Lane",Night,"Clear",false,false,false,28,46,46,CAUTION,50,80,12
+Night_Clear_Baseline,SEG-13,1.2-1.3,"Thandalam East",Night,"Clear",false,false,false,10,28,28,SAFE,70,80,3
+Night_Clear_Baseline,SEG-14,1.3-1.4,"College Bus Crossing",Night,"Clear",false,false,false,38,56,56,CAUTION,50,70,17
+Night_Clear_Baseline,SEG-15,1.4-1.5,"Thandalam Hospital Gate",Night,"Clear",false,false,false,65,83,83,DANGER,35,70,27
+Night_Clear_Baseline,SEG-16,1.5-1.6,"Thandalam West Flyover Ramp",Night,"Clear",false,false,false,37,55,55,CAUTION,50,70,15
+Night_Clear_Baseline,SEG-17,1.6-1.7,"NH-48 Elevated Exit",Night,"Clear",false,false,false,22,40,40,CAUTION,50,80,9
+Night_Clear_Baseline,SEG-18,1.7-1.8,"Irungattukottai East",Night,"Clear",false,false,false,11,29,29,SAFE,70,80,4
+Night_Clear_Baseline,SEG-19,1.8-1.9,"Container Depot Gate",Night,"Clear",false,false,false,27,45,45,CAUTION,50,80,11
+Night_Clear_Baseline,SEG-20,1.9-2.0,"Sriperumbudur Approach",Night,"Clear",false,false,false,12,30,30,SAFE,70,80,4
+Day_HeavyRain_Baseline,SEG-01,0.0-0.1,"Poonamallee Outer East",Day,"Heavy Rain",false,false,false,9,31,31,CAUTION,50,80,3
+Day_HeavyRain_Baseline,SEG-02,0.1-0.2,"Nazarathpet West",Day,"Heavy Rain",false,false,false,11,33,33,CAUTION,50,80,4
+Day_HeavyRain_Baseline,SEG-03,0.2-0.3,"Kuthambakkam Entry",Day,"Heavy Rain",false,false,false,30,52,52,CAUTION,50,80,11
+Day_HeavyRain_Baseline,SEG-04,0.3-0.4,"Kuthambakkam Service Merge",Day,"Heavy Rain",false,false,false,36,58,58,CAUTION,50,80,14
+Day_HeavyRain_Baseline,SEG-05,0.4-0.5,"Logistics Park Front",Day,"Heavy Rain",false,false,false,14,36,36,CAUTION,50,80,5
+Day_HeavyRain_Baseline,SEG-06,0.5-0.6,"Palanjur East Approach",Day,"Heavy Rain",false,false,false,38,60,60,CAUTION,50,80,12
+Day_HeavyRain_Baseline,SEG-07,0.6-0.7,"Palanjur Bend (Blackspot)",Day,"Heavy Rain",false,false,false,69,91,91,DANGER,35,70,29
+Day_HeavyRain_Baseline,SEG-08,0.7-0.8,"Palanjur Curve Apex",Day,"Heavy Rain",false,false,false,58,80,80,DANGER,35,70,22
+Day_HeavyRain_Baseline,SEG-09,0.8-0.9,"Palanjur Drain Crossing",Day,"Heavy Rain",false,false,false,44,66,66,DANGER,35,70,16
+Day_HeavyRain_Baseline,SEG-10,0.9-1.0,"Chembarambakkam Feeder Rd",Day,"Heavy Rain",false,false,false,42,64,64,DANGER,35,80,18
+Day_HeavyRain_Baseline,SEG-11,1.0-1.1,"NH-48 Lakefront Straight",Day,"Heavy Rain",false,false,false,12,34,34,CAUTION,50,80,4
+Day_HeavyRain_Baseline,SEG-12,1.1-1.2,"Weighbridge Lane",Day,"Heavy Rain",false,false,false,28,50,50,CAUTION,50,80,12
+Day_HeavyRain_Baseline,SEG-13,1.2-1.3,"Thandalam East",Day,"Heavy Rain",false,false,false,10,32,32,CAUTION,50,80,3
+Day_HeavyRain_Baseline,SEG-14,1.3-1.4,"College Bus Crossing",Day,"Heavy Rain",false,false,false,38,60,60,CAUTION,50,70,17
+Day_HeavyRain_Baseline,SEG-15,1.4-1.5,"Thandalam Hospital Gate",Day,"Heavy Rain",false,false,false,65,87,87,DANGER,35,70,27
+Day_HeavyRain_Baseline,SEG-16,1.5-1.6,"Thandalam West Flyover Ramp",Day,"Heavy Rain",false,false,false,37,59,59,CAUTION,50,70,15
+Day_HeavyRain_Baseline,SEG-17,1.6-1.7,"NH-48 Elevated Exit",Day,"Heavy Rain",false,false,false,22,44,44,CAUTION,50,80,9
+Day_HeavyRain_Baseline,SEG-18,1.7-1.8,"Irungattukottai East",Day,"Heavy Rain",false,false,false,11,33,33,CAUTION,50,80,4
+Day_HeavyRain_Baseline,SEG-19,1.8-1.9,"Container Depot Gate",Day,"Heavy Rain",false,false,false,27,49,49,CAUTION,50,80,11
+Day_HeavyRain_Baseline,SEG-20,1.9-2.0,"Sriperumbudur Approach",Day,"Heavy Rain",false,false,false,12,34,34,CAUTION,50,80,4
+Night_HeavyRain_Baseline,SEG-01,0.0-0.1,"Poonamallee Outer East",Night,"Heavy Rain",false,false,false,9,49,49,CAUTION,50,80,3
+Night_HeavyRain_Baseline,SEG-02,0.1-0.2,"Nazarathpet West",Night,"Heavy Rain",false,false,false,11,51,51,CAUTION,50,80,4
+Night_HeavyRain_Baseline,SEG-03,0.2-0.3,"Kuthambakkam Entry",Night,"Heavy Rain",false,false,false,30,70,70,DANGER,35,80,11
+Night_HeavyRain_Baseline,SEG-04,0.3-0.4,"Kuthambakkam Service Merge",Night,"Heavy Rain",false,false,false,36,76,76,DANGER,35,80,14
+Night_HeavyRain_Baseline,SEG-05,0.4-0.5,"Logistics Park Front",Night,"Heavy Rain",false,false,false,14,54,54,CAUTION,50,80,5
+Night_HeavyRain_Baseline,SEG-06,0.5-0.6,"Palanjur East Approach",Night,"Heavy Rain",false,false,false,38,78,78,DANGER,35,80,12
+Night_HeavyRain_Baseline,SEG-07,0.6-0.7,"Palanjur Bend (Blackspot)",Night,"Heavy Rain",false,false,false,69,100,100,DANGER,35,70,29
+Night_HeavyRain_Baseline,SEG-08,0.7-0.8,"Palanjur Curve Apex",Night,"Heavy Rain",false,false,false,58,98,98,DANGER,35,70,22
+Night_HeavyRain_Baseline,SEG-09,0.8-0.9,"Palanjur Drain Crossing",Night,"Heavy Rain",false,false,false,44,84,84,DANGER,35,70,16
+Night_HeavyRain_Baseline,SEG-10,0.9-1.0,"Chembarambakkam Feeder Rd",Night,"Heavy Rain",false,false,false,42,82,82,DANGER,35,80,18
+Night_HeavyRain_Baseline,SEG-11,1.0-1.1,"NH-48 Lakefront Straight",Night,"Heavy Rain",false,false,false,12,52,52,CAUTION,50,80,4
+Night_HeavyRain_Baseline,SEG-12,1.1-1.2,"Weighbridge Lane",Night,"Heavy Rain",false,false,false,28,68,68,DANGER,35,80,12
+Night_HeavyRain_Baseline,SEG-13,1.2-1.3,"Thandalam East",Night,"Heavy Rain",false,false,false,10,50,50,CAUTION,50,80,3
+Night_HeavyRain_Baseline,SEG-14,1.3-1.4,"College Bus Crossing",Night,"Heavy Rain",false,false,false,38,78,78,DANGER,35,70,17
+Night_HeavyRain_Baseline,SEG-15,1.4-1.5,"Thandalam Hospital Gate",Night,"Heavy Rain",false,false,false,65,100,100,DANGER,35,70,27
+Night_HeavyRain_Baseline,SEG-16,1.5-1.6,"Thandalam West Flyover Ramp",Night,"Heavy Rain",false,false,false,37,77,77,DANGER,35,70,15
+Night_HeavyRain_Baseline,SEG-17,1.6-1.7,"NH-48 Elevated Exit",Night,"Heavy Rain",false,false,false,22,62,62,DANGER,35,80,9
+Night_HeavyRain_Baseline,SEG-18,1.7-1.8,"Irungattukottai East",Night,"Heavy Rain",false,false,false,11,51,51,CAUTION,50,80,4
+Night_HeavyRain_Baseline,SEG-19,1.8-1.9,"Container Depot Gate",Night,"Heavy Rain",false,false,false,27,67,67,DANGER,35,80,11
+Night_HeavyRain_Baseline,SEG-20,1.9-2.0,"Sriperumbudur Approach",Night,"Heavy Rain",false,false,false,12,52,52,CAUTION,50,80,4
+Night_HeavyRain_AllFixes,SEG-01,0.0-0.1,"Poonamallee Outer East",Night,"Heavy Rain",true,true,true,9,49,31,CAUTION,50,80,3
+Night_HeavyRain_AllFixes,SEG-02,0.1-0.2,"Nazarathpet West",Night,"Heavy Rain",true,true,true,11,51,32,CAUTION,50,80,4
+Night_HeavyRain_AllFixes,SEG-03,0.2-0.3,"Kuthambakkam Entry",Night,"Heavy Rain",true,true,true,30,70,48,CAUTION,50,80,11
+Night_HeavyRain_AllFixes,SEG-04,0.3-0.4,"Kuthambakkam Service Merge",Night,"Heavy Rain",true,true,true,36,76,53,CAUTION,50,80,14
+Night_HeavyRain_AllFixes,SEG-05,0.4-0.5,"Logistics Park Front",Night,"Heavy Rain",true,true,true,14,54,34,CAUTION,50,80,5
+Night_HeavyRain_AllFixes,SEG-06,0.5-0.6,"Palanjur East Approach",Night,"Heavy Rain",true,true,true,38,78,55,CAUTION,50,80,12
+Night_HeavyRain_AllFixes,SEG-07,0.6-0.7,"Palanjur Bend (Blackspot)",Night,"Heavy Rain",true,true,true,69,100,82,DANGER,35,70,29
+Night_HeavyRain_AllFixes,SEG-08,0.7-0.8,"Palanjur Curve Apex",Night,"Heavy Rain",true,true,true,58,98,72,DANGER,35,70,22
+Night_HeavyRain_AllFixes,SEG-09,0.8-0.9,"Palanjur Drain Crossing",Night,"Heavy Rain",true,true,true,44,84,60,CAUTION,50,70,16
+Night_HeavyRain_AllFixes,SEG-10,0.9-1.0,"Chembarambakkam Feeder Rd",Night,"Heavy Rain",true,true,true,42,82,58,CAUTION,50,80,18
+Night_HeavyRain_AllFixes,SEG-11,1.0-1.1,"NH-48 Lakefront Straight",Night,"Heavy Rain",true,true,true,12,52,33,CAUTION,50,80,4
+Night_HeavyRain_AllFixes,SEG-12,1.1-1.2,"Weighbridge Lane",Night,"Heavy Rain",true,true,true,28,68,47,CAUTION,50,80,12
+Night_HeavyRain_AllFixes,SEG-13,1.2-1.3,"Thandalam East",Night,"Heavy Rain",true,true,true,10,50,31,CAUTION,50,80,3
+Night_HeavyRain_AllFixes,SEG-14,1.3-1.4,"College Bus Crossing",Night,"Heavy Rain",true,true,true,38,78,55,CAUTION,50,70,17
+Night_HeavyRain_AllFixes,SEG-15,1.4-1.5,"Thandalam Hospital Gate",Night,"Heavy Rain",true,true,true,65,100,78,DANGER,35,70,27
+Night_HeavyRain_AllFixes,SEG-16,1.5-1.6,"Thandalam West Flyover Ramp",Night,"Heavy Rain",true,true,true,37,77,54,CAUTION,50,70,15
+Night_HeavyRain_AllFixes,SEG-17,1.6-1.7,"NH-48 Elevated Exit",Night,"Heavy Rain",true,true,true,22,62,41,CAUTION,50,80,9
+Night_HeavyRain_AllFixes,SEG-18,1.7-1.8,"Irungattukottai East",Night,"Heavy Rain",true,true,true,11,51,33,CAUTION,50,80,4
+Night_HeavyRain_AllFixes,SEG-19,1.8-1.9,"Container Depot Gate",Night,"Heavy Rain",true,true,true,27,67,46,CAUTION,50,80,11
+Night_HeavyRain_AllFixes,SEG-20,1.9-2.0,"Sriperumbudur Approach",Night,"Heavy Rain",true,true,true,12,52,33,CAUTION,50,80,4
+Night_Fog_Baseline,SEG-01,0.0-0.1,"Poonamallee Outer East",Night,"Fog",false,false,false,9,55,55,CAUTION,50,80,3
+Night_Fog_Baseline,SEG-02,0.1-0.2,"Nazarathpet West",Night,"Fog",false,false,false,11,57,57,CAUTION,50,80,4
+Night_Fog_Baseline,SEG-03,0.2-0.3,"Kuthambakkam Entry",Night,"Fog",false,false,false,30,76,76,DANGER,35,80,11
+Night_Fog_Baseline,SEG-04,0.3-0.4,"Kuthambakkam Service Merge",Night,"Fog",false,false,false,36,82,82,DANGER,35,80,14
+Night_Fog_Baseline,SEG-05,0.4-0.5,"Logistics Park Front",Night,"Fog",false,false,false,14,60,60,CAUTION,50,80,5
+Night_Fog_Baseline,SEG-06,0.5-0.6,"Palanjur East Approach",Night,"Fog",false,false,false,38,84,84,DANGER,35,80,12
+Night_Fog_Baseline,SEG-07,0.6-0.7,"Palanjur Bend (Blackspot)",Night,"Fog",false,false,false,69,100,100,DANGER,35,70,29
+Night_Fog_Baseline,SEG-08,0.7-0.8,"Palanjur Curve Apex",Night,"Fog",false,false,false,58,100,100,DANGER,35,70,22
+Night_Fog_Baseline,SEG-09,0.8-0.9,"Palanjur Drain Crossing",Night,"Fog",false,false,false,44,90,90,DANGER,35,70,16
+Night_Fog_Baseline,SEG-10,0.9-1.0,"Chembarambakkam Feeder Rd",Night,"Fog",false,false,false,42,88,88,DANGER,35,80,18
+Night_Fog_Baseline,SEG-11,1.0-1.1,"NH-48 Lakefront Straight",Night,"Fog",false,false,false,12,58,58,CAUTION,50,80,4
+Night_Fog_Baseline,SEG-12,1.1-1.2,"Weighbridge Lane",Night,"Fog",false,false,false,28,74,74,DANGER,35,80,12
+Night_Fog_Baseline,SEG-13,1.2-1.3,"Thandalam East",Night,"Fog",false,false,false,10,56,56,CAUTION,50,80,3
+Night_Fog_Baseline,SEG-14,1.3-1.4,"College Bus Crossing",Night,"Fog",false,false,false,38,84,84,DANGER,35,70,17
+Night_Fog_Baseline,SEG-15,1.4-1.5,"Thandalam Hospital Gate",Night,"Fog",false,false,false,65,100,100,DANGER,35,70,27
+Night_Fog_Baseline,SEG-16,1.5-1.6,"Thandalam West Flyover Ramp",Night,"Fog",false,false,false,37,83,83,DANGER,35,70,15
+Night_Fog_Baseline,SEG-17,1.6-1.7,"NH-48 Elevated Exit",Night,"Fog",false,false,false,22,68,68,DANGER,35,80,9
+Night_Fog_Baseline,SEG-18,1.7-1.8,"Irungattukottai East",Night,"Fog",false,false,false,11,57,57,CAUTION,50,80,4
+Night_Fog_Baseline,SEG-19,1.8-1.9,"Container Depot Gate",Night,"Fog",false,false,false,27,73,73,DANGER,35,80,11
+Night_Fog_Baseline,SEG-20,1.9-2.0,"Sriperumbudur Approach",Night,"Fog",false,false,false,12,58,58,CAUTION,50,80,4
+Night_Fog_AllFixes,SEG-01,0.0-0.1,"Poonamallee Outer East",Night,"Fog",true,true,true,9,55,36,CAUTION,50,80,3
+Night_Fog_AllFixes,SEG-02,0.1-0.2,"Nazarathpet West",Night,"Fog",true,true,true,11,57,37,CAUTION,50,80,4
+Night_Fog_AllFixes,SEG-03,0.2-0.3,"Kuthambakkam Entry",Night,"Fog",true,true,true,30,76,53,CAUTION,50,80,11
+Night_Fog_AllFixes,SEG-04,0.3-0.4,"Kuthambakkam Service Merge",Night,"Fog",true,true,true,36,82,58,CAUTION,50,80,14
+Night_Fog_AllFixes,SEG-05,0.4-0.5,"Logistics Park Front",Night,"Fog",true,true,true,14,60,39,CAUTION,50,80,5
+Night_Fog_AllFixes,SEG-06,0.5-0.6,"Palanjur East Approach",Night,"Fog",true,true,true,38,84,60,CAUTION,50,80,12
+Night_Fog_AllFixes,SEG-07,0.6-0.7,"Palanjur Bend (Blackspot)",Night,"Fog",true,true,true,69,100,86,DANGER,35,70,29
+Night_Fog_AllFixes,SEG-08,0.7-0.8,"Palanjur Curve Apex",Night,"Fog",true,true,true,58,100,77,DANGER,35,70,22
+Night_Fog_AllFixes,SEG-09,0.8-0.9,"Palanjur Drain Crossing",Night,"Fog",true,true,true,44,90,65,DANGER,35,70,16
+Night_Fog_AllFixes,SEG-10,0.9-1.0,"Chembarambakkam Feeder Rd",Night,"Fog",true,true,true,42,88,63,DANGER,35,80,18
+Night_Fog_AllFixes,SEG-11,1.0-1.1,"NH-48 Lakefront Straight",Night,"Fog",true,true,true,12,58,38,CAUTION,50,80,4
+Night_Fog_AllFixes,SEG-12,1.1-1.2,"Weighbridge Lane",Night,"Fog",true,true,true,28,74,51,CAUTION,50,80,12
+Night_Fog_AllFixes,SEG-13,1.2-1.3,"Thandalam East",Night,"Fog",true,true,true,10,56,36,CAUTION,50,80,3
+Night_Fog_AllFixes,SEG-14,1.3-1.4,"College Bus Crossing",Night,"Fog",true,true,true,38,84,60,CAUTION,50,70,17
+Night_Fog_AllFixes,SEG-15,1.4-1.5,"Thandalam Hospital Gate",Night,"Fog",true,true,true,65,100,83,DANGER,35,70,27
+Night_Fog_AllFixes,SEG-16,1.5-1.6,"Thandalam West Flyover Ramp",Night,"Fog",true,true,true,37,83,59,CAUTION,50,70,15
+Night_Fog_AllFixes,SEG-17,1.6-1.7,"NH-48 Elevated Exit",Night,"Fog",true,true,true,22,68,46,CAUTION,50,80,9
+Night_Fog_AllFixes,SEG-18,1.7-1.8,"Irungattukottai East",Night,"Fog",true,true,true,11,57,37,CAUTION,50,80,4
+Night_Fog_AllFixes,SEG-19,1.8-1.9,"Container Depot Gate",Night,"Fog",true,true,true,27,73,51,CAUTION,50,80,11
+Night_Fog_AllFixes,SEG-20,1.9-2.0,"Sriperumbudur Approach",Night,"Fog",true,true,true,12,58,38,CAUTION,50,80,4

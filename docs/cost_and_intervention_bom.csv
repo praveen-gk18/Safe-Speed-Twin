@@ -1,0 +1,8 @@
+Category,Item,Specification,Est_Cost_INR,Notes
+Software (Digital Twin),Web Dashboard & Driver PWA,React + Vite + Leaflet + Keyless OSM + Web Speech API,0,Open-source stack; zero paid map/voice API fees
+Software (Hosting),Static CDN Hosting (Vercel / Cloud),HTTPS SPA deployment for authority dashboard & PWA,0,Free tier covers PoC and early district pilot
+Alternative Baseline,Dynamic LED Variable Speed Gantry (Per Site),Overhead steel truss + LED matrix + grid/backup power,1500000 - 3500000,High CAPEX limits widespread rural deployment
+Intervention (What-If),Thermoplastic Rumble Strips (Per 100m),Transverse raised bar markings across approach lanes,25000 - 45000,Models -15% speed-variance risk reduction
+Intervention (What-If),Solar Blinkers & Reflective Signage (Per 100m),IP65 solar-powered amber studs + retroreflective chevrons,35000 - 65000,Models -25% Night and Fog penalty reduction
+Intervention (What-If),High-Grip Micro-Surfacing (Per 100m),Polymer-modified anti-skid friction course treatment,120000 - 220000,Models -30% Heavy Rain penalty reduction
+Optional Edge Pilot,Fleet Smartphone Mount & Data Pack (Per Vehicle),Uses existing driver Android phones for offline alerts,1500 - 3000,Zero roadside hardware required to start alerting

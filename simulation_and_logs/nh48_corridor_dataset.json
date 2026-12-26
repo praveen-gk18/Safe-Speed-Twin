@@ -1,0 +1,612 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "corridor": "NH-48 Poonamallee–Palanjur–Sriperumbudur, Chennai",
+    "segments": 20,
+    "segmentLengthMeters": 100,
+    "telemetryMode": "PoC Mode: Simulated Fleet Telemetry",
+    "generatedAt": "2026-12-26T15:31:50.055Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-01",
+        "chainageStartKm": "0.0",
+        "chainageEndKm": "0.1",
+        "landmark": "Poonamallee Outer East",
+        "feature": "Straight 6-Lane Approach",
+        "featureTa": "நேரான 6-வழிச் சாலை அணுகுமுறை",
+        "curvature": 8,
+        "junctionDensity": 10,
+        "brakingEvents": 10,
+        "brakingCountWeekly": 3,
+        "staticLimitKmh": 80,
+        "bearingDeg": 255.8
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.048548,
+            13.037292
+          ],
+          [
+            80.047653,
+            13.037071
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-02",
+        "chainageStartKm": "0.1",
+        "chainageEndKm": "0.2",
+        "landmark": "Nazarathpet West",
+        "feature": "Open Highway Stretch",
+        "featureTa": "திறந்த நெடுஞ்சாலைப் பகுதி",
+        "curvature": 10,
+        "junctionDensity": 12,
+        "brakingEvents": 10,
+        "brakingCountWeekly": 4,
+        "staticLimitKmh": 80,
+        "bearingDeg": 255.2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.047653,
+            13.037071
+          ],
+          [
+            80.046761,
+            13.036842
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-03",
+        "chainageStartKm": "0.2",
+        "chainageEndKm": "0.3",
+        "landmark": "Kuthambakkam Entry",
+        "feature": "Bus Bay Merging Zone",
+        "featureTa": "பேருந்து நிறுத்த இணைப்புப் பகுதி",
+        "curvature": 14,
+        "junctionDensity": 42,
+        "brakingEvents": 36,
+        "brakingCountWeekly": 11,
+        "staticLimitKmh": 80,
+        "bearingDeg": 254.4
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.046761,
+            13.036842
+          ],
+          [
+            80.045872,
+            13.0366
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-04",
+        "chainageStartKm": "0.3",
+        "chainageEndKm": "0.4",
+        "landmark": "Kuthambakkam Service Merge",
+        "feature": "Median Opening & U-Turn Gap",
+        "featureTa": "நடுத்தடுப்பு திறப்பு & U-வளைவு",
+        "curvature": 16,
+        "junctionDensity": 50,
+        "brakingEvents": 44,
+        "brakingCountWeekly": 14,
+        "staticLimitKmh": 80,
+        "bearingDeg": 253.3
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.045872,
+            13.0366
+          ],
+          [
+            80.044988,
+            13.036341
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-05",
+        "chainageStartKm": "0.4",
+        "chainageEndKm": "0.5",
+        "landmark": "Logistics Park Front",
+        "feature": "Straight Industrial Frontage",
+        "featureTa": "நேரான தொழிற்பேட்டை முகப்பு",
+        "curvature": 10,
+        "junctionDensity": 18,
+        "brakingEvents": 14,
+        "brakingCountWeekly": 5,
+        "staticLimitKmh": 80,
+        "bearingDeg": 252.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.044988,
+            13.036341
+          ],
+          [
+            80.044106,
+            13.036074
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-06",
+        "chainageStartKm": "0.5",
+        "chainageEndKm": "0.6",
+        "landmark": "Palanjur East Approach",
+        "feature": "Curve Entry Transition",
+        "featureTa": "வளைவு நுழைவு மாற்றப் பகுதி",
+        "curvature": 42,
+        "junctionDensity": 34,
+        "brakingEvents": 36,
+        "brakingCountWeekly": 12,
+        "staticLimitKmh": 80,
+        "bearingDeg": 251
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.044106,
+            13.036074
+          ],
+          [
+            80.043234,
+            13.035781
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-07",
+        "chainageStartKm": "0.6",
+        "chainageEndKm": "0.7",
+        "landmark": "Palanjur Bend (Blackspot)",
+        "feature": "Sharp Curve + Service Road Junction",
+        "featureTa": "கடுமையான வளைவு + இணைப்புச் சாலை சந்திப்பு",
+        "curvature": 70,
+        "junctionDensity": 60,
+        "brakingEvents": 74,
+        "brakingCountWeekly": 29,
+        "staticLimitKmh": 70,
+        "bearingDeg": 247.3
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.043234,
+            13.035781
+          ],
+          [
+            80.042382,
+            13.035434
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-08",
+        "chainageStartKm": "0.7",
+        "chainageEndKm": "0.8",
+        "landmark": "Palanjur Curve Apex",
+        "feature": "Blind Curve + Heavy Freight Braking",
+        "featureTa": "மறைவான வளைவு + கனரக வாகன பிரேக்கிங்",
+        "curvature": 68,
+        "junctionDensity": 44,
+        "brakingEvents": 58,
+        "brakingCountWeekly": 22,
+        "staticLimitKmh": 70,
+        "bearingDeg": 244
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.042382,
+            13.035434
+          ],
+          [
+            80.041553,
+            13.03504
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-09",
+        "chainageStartKm": "0.8",
+        "chainageEndKm": "0.9",
+        "landmark": "Palanjur Drain Crossing",
+        "feature": "Curve Exit & Waterlogging Dip",
+        "featureTa": "வளைவு வெளியேற்றம் & நீர் தேங்கும் பள்ளம்",
+        "curvature": 48,
+        "junctionDensity": 36,
+        "brakingEvents": 45,
+        "brakingCountWeekly": 16,
+        "staticLimitKmh": 70,
+        "bearingDeg": 242.5
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.041553,
+            13.03504
+          ],
+          [
+            80.040734,
+            13.034624
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-10",
+        "chainageStartKm": "0.9",
+        "chainageEndKm": "1.0",
+        "landmark": "Chembarambakkam Feeder Rd",
+        "feature": "Rural Cross-Road + Pedestrian Zone",
+        "featureTa": "கிராமப்புற குறுக்குச்சாலை & பாதசாரி பகுதி",
+        "curvature": 24,
+        "junctionDensity": 56,
+        "brakingEvents": 48,
+        "brakingCountWeekly": 18,
+        "staticLimitKmh": 80,
+        "bearingDeg": 238.8
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.040734,
+            13.034624
+          ],
+          [
+            80.039945,
+            13.034158
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-11",
+        "chainageStartKm": "1.0",
+        "chainageEndKm": "1.1",
+        "landmark": "NH-48 Lakefront Straight",
+        "feature": "Highway Center Corridor",
+        "featureTa": "நெடுஞ்சாலை மையப் பகுதி",
+        "curvature": 10,
+        "junctionDensity": 14,
+        "brakingEvents": 12,
+        "brakingCountWeekly": 4,
+        "staticLimitKmh": 80,
+        "bearingDeg": 237.8
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.039945,
+            13.034158
+          ],
+          [
+            80.039164,
+            13.033678
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-12",
+        "chainageStartKm": "1.1",
+        "chainageEndKm": "1.2",
+        "landmark": "Weighbridge Lane",
+        "feature": "Truck Weighbridge Exit Merge",
+        "featureTa": "சரக்கு வாகன எடைமேடை வெளியேற்றம்",
+        "curvature": 16,
+        "junctionDensity": 38,
+        "brakingEvents": 32,
+        "brakingCountWeekly": 12,
+        "staticLimitKmh": 80,
+        "bearingDeg": 238.2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.039164,
+            13.033678
+          ],
+          [
+            80.03838,
+            13.033205
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-13",
+        "chainageStartKm": "1.2",
+        "chainageEndKm": "1.3",
+        "landmark": "Thandalam East",
+        "feature": "Open Divided Carriageway",
+        "featureTa": "திறந்த இருவழிப் பாதை",
+        "curvature": 8,
+        "junctionDensity": 10,
+        "brakingEvents": 12,
+        "brakingCountWeekly": 3,
+        "staticLimitKmh": 80,
+        "bearingDeg": 239.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.03838,
+            13.033205
+          ],
+          [
+            80.037583,
+            13.032751
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-14",
+        "chainageStartKm": "1.3",
+        "chainageEndKm": "1.4",
+        "landmark": "College Bus Crossing",
+        "feature": "Institutional Zone Entry",
+        "featureTa": "கல்வி நிறுவனப் பகுதி நுழைவு",
+        "curvature": 20,
+        "junctionDensity": 54,
+        "brakingEvents": 44,
+        "brakingCountWeekly": 17,
+        "staticLimitKmh": 70,
+        "bearingDeg": 240.3
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.037583,
+            13.032751
+          ],
+          [
+            80.036781,
+            13.032305
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-15",
+        "chainageStartKm": "1.4",
+        "chainageEndKm": "1.5",
+        "landmark": "Thandalam Hospital Gate",
+        "feature": "Unmarked U-Turn + Pedestrian Spillover",
+        "featureTa": "அடையாளமற்ற U-வளைவு + பாதசாரி நெரிசல்",
+        "curvature": 54,
+        "junctionDensity": 76,
+        "brakingEvents": 68,
+        "brakingCountWeekly": 27,
+        "staticLimitKmh": 70,
+        "bearingDeg": 238.3
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.036781,
+            13.032305
+          ],
+          [
+            80.035996,
+            13.031833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-16",
+        "chainageStartKm": "1.5",
+        "chainageEndKm": "1.6",
+        "landmark": "Thandalam West Flyover Ramp",
+        "feature": "Service Road Merge & Narrow Shoulder",
+        "featureTa": "இணைப்புச் சாலை & குறுகிய ஓரப்பாதை",
+        "curvature": 26,
+        "junctionDensity": 46,
+        "brakingEvents": 40,
+        "brakingCountWeekly": 15,
+        "staticLimitKmh": 70,
+        "bearingDeg": 239.2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.035996,
+            13.031833
+          ],
+          [
+            80.035203,
+            13.031372
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-17",
+        "chainageStartKm": "1.6",
+        "chainageEndKm": "1.7",
+        "landmark": "NH-48 Elevated Exit",
+        "feature": "Flyover Descent Grade",
+        "featureTa": "மேம்பால இறக்கச் சரிவு",
+        "curvature": 18,
+        "junctionDensity": 20,
+        "brakingEvents": 26,
+        "brakingCountWeekly": 9,
+        "staticLimitKmh": 80,
+        "bearingDeg": 238.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.035203,
+            13.031372
+          ],
+          [
+            80.034414,
+            13.030905
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-18",
+        "chainageStartKm": "1.7",
+        "chainageEndKm": "1.8",
+        "landmark": "Irungattukottai East",
+        "feature": "Clear Rural Straightaway",
+        "featureTa": "தெளிவான கிராமப்புற நேர்ப்பாதை",
+        "curvature": 8,
+        "junctionDensity": 12,
+        "brakingEvents": 14,
+        "brakingCountWeekly": 4,
+        "staticLimitKmh": 80,
+        "bearingDeg": 238.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.034414,
+            13.030905
+          ],
+          [
+            80.033625,
+            13.030438
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-19",
+        "chainageStartKm": "1.8",
+        "chainageEndKm": "1.9",
+        "landmark": "Container Depot Gate",
+        "feature": "Freight Yard Turn-In",
+        "featureTa": "சரக்கு முனையத் திருப்பம்",
+        "curvature": 18,
+        "junctionDensity": 36,
+        "brakingEvents": 30,
+        "brakingCountWeekly": 11,
+        "staticLimitKmh": 80,
+        "bearingDeg": 239.2
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.033625,
+            13.030438
+          ],
+          [
+            80.032832,
+            13.029978
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "SEG-20",
+        "chainageStartKm": "1.9",
+        "chainageEndKm": "2.0",
+        "landmark": "Sriperumbudur Approach",
+        "feature": "Sriperumbudur Corridor Exit",
+        "featureTa": "ஸ்ரீபெரும்புதூர் வழித்தட வெளியேற்றம்",
+        "curvature": 10,
+        "junctionDensity": 14,
+        "brakingEvents": 12,
+        "brakingCountWeekly": 4,
+        "staticLimitKmh": 80,
+        "bearingDeg": 238.6
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            80.032832,
+            13.029978
+          ],
+          [
+            80.032044,
+            13.02951
+          ]
+        ]
+      }
+    }
+  ]
+}

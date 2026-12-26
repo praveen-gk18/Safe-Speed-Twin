@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: "Inter", "Noto Sans Tamil", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #0b0f19;
+  color: #f8fafc;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0b0f19;
+}
+
+/* Keyless OpenStreetMap dark-mode tile filter */
+.dark-tiles {
+  filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9);
+  transition: filter 350ms ease;
+}
+
+.dark-tiles-night {
+  filter: invert(1) hue-rotate(180deg) brightness(0.68) contrast(0.98) saturate(0.85);
+}
+
+/* Glassmorphism command center card surface */
+.glass-panel {
+  background-color: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #1f2937;
+}
+
+/* Custom sleek Leaflet tooltip & attribution */
+.leaflet-container {
+  background: #0b0f19 !important;
+  font-family: "Inter", "Noto Sans Tamil", system-ui, sans-serif;
+}
+
+.leaflet-control-attribution {
+  background: rgba(11, 15, 25, 0.78) !important;
+  color: #64748b !important;
+  font-size: 9px !important;
+  padding: 2px 6px !important;
+  border-top-left-radius: 6px;
+}
+
+.leaflet-control-attribution a {
+  color: #94a3b8 !important;
+}
+
+.safespeed-tooltip {
+  background: rgba(11, 15, 25, 0.94) !important;
+  border: 1px solid #334155 !important;
+  border-radius: 10px !important;
+  padding: 6px 10px !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55) !important;
+  color: #f8fafc !important;
+  min-width: 175px;
+}
+
+.safespeed-tooltip::before {
+  border-top-color: #334155 !important;
+}
+
+.vehicle-marker-wrapper,
+.endpoint-label-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Vehicle radar beacon animations */
+@keyframes beaconPulse {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.95;
+  }
+  70% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.vehicle-beacon-danger {
+  animation: beaconPulse 1.05s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
+
+.vehicle-beacon-active {
+  animation: beaconPulse 1.6s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
+
+.vehicle-beacon-idle {
+  animation: beaconPulse 2.8s ease-out infinite;
+  opacity: 0.55;
+}
+
+/* Driver app danger banner pulse */
+@keyframes alertDangerGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.28);
+  }
+  50% {
+    box-shadow: 0 0 22px 2px rgba(239, 68, 68, 0.42);
+  }
+}
+
+.alert-pulse-danger {
+  animation: alertDangerGlow 1.5s ease-in-out infinite;
+}
+
+/* 4-bar audio equalizer animation */
+@keyframes eqBounce {
+  0%,
+  100% {
+    height: 4px;
+  }
+  50% {
+    height: 15px;
+  }
+}
+
+.eq-bar {
+  animation: eqBounce 0.55s ease-in-out infinite;
+}
+.eq-bar-0 {
+  animation-delay: 0s;
+}
+.eq-bar-1 {
+  animation-delay: 0.14s;
+  animation-duration: 0.48s;
+}
+.eq-bar-2 {
+  animation-delay: 0.28s;
+  animation-duration: 0.62s;
+}
+.eq-bar-3 {
+  animation-delay: 0.08s;
+  animation-duration: 0.52s;
+}
+
+/* Subtle atmospheric overlays */
+@keyframes rainDrift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: -32px 120px;
+  }
+}
+
+.rain-overlay {
+  background-image: repeating-linear-gradient(
+    -15deg,
+    transparent 0px,
+    transparent 18px,
+    rgba(125, 211, 252, 0.07) 18px,
+    rgba(125, 211, 252, 0.07) 19px
+  );
+  background-size: 96px 120px;
+  animation: rainDrift 0.9s linear infinite;
+}
+
+.fog-overlay {
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(148, 163, 184, 0.16) 0%,
+    rgba(100, 116, 139, 0.28) 65%,
+    rgba(15, 23, 42, 0.34) 100%
+  );
+}
+
+/* Toast entrance */
+@keyframes toastSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.toast-slide-up {
+  animation: toastSlideUp 240ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
